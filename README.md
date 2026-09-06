@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Robert Ireri 👋
 
-<!--
-**robertireri/robertireri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a PhD student in Mathematics at Kansas State University with interests in computational and applied mathematics.
 
-Here are some ideas to get you started:
+## 🔬 Research Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Inverse Problems and Imaging
+- Numerical Methods for Partial Differential Equations
+- Inverse Scattering
+- Regularization Methods
+- Scientific Computing
+
+## 💻 Computational Tools
+
+- MATLAB
+- Python
+- LaTeX
+
+## 📚 Current Focus
+
+My research focuses on developing and implementing numerical methods for inverse problems involving partial differential equations, with particular interest in reconstruction methods and computational techniques for ill-posed problems.
+
+## 🤝 Collaboration
+
+I am interested in research collaborations involving inverse problems, numerical PDEs, scientific computing, and related areas of applied mathematics.
